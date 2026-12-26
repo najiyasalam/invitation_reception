@@ -558,7 +558,7 @@
 
     // Automatically open the invitation after a brief loading moment.
     document.body.style.overflow = 'hidden';
-    const loadingDelay = window.matchMedia('(max-width: 639px)').matches ? 3800 : 2800;
+    const loadingDelay = window.matchMedia('(max-width: 639px)').matches ? 5800 : 4800;
     window.setTimeout(() => {
       const gate = document.getElementById('glass-gate');
       if (!gate) return;
