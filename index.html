@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title> Mufas &amp; Najiya — Nikah</title>
+  <title>Mufas &amp; Najiya — Reception </title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -555,7 +555,7 @@
 
         <p class="gate-bismillah mt-7 font-arabic text-center text-3xl text-[#f2dcab]">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
         <p data-i18n="gate_label" class="mt-5 text-center font-caps text-xs tracking-[0.34em] uppercase text-[#dfc07c]">
-          The Nikah Of
+          The Reception Of
         </p>
         <h2 class="mt-5 flex items-baseline justify-center gap-3 font-script-ui text-6xl sm:text-7xl font-normal text-[#fbf6ee]">
           <span>M</span><span class="font-serif-ui text-3xl sm:text-4xl italic text-[#dfc07c]">&amp;</span><span>N</span>
@@ -777,7 +777,7 @@
   <script>
     const COPY = {
       en: {
-        gate_label: 'The Nikah Of', loading: 'Opening invitation...',
+        gate_label: 'The Reception Of', loading: 'Opening invitation...',
         hero_sub: 'With gratitude to the Almighty, our families warmly invite you to share in our joy and prayers.',
         val_date: 'Sunday, 24 January 2027',
         quran_sub: '“And among His signs is that He created for you from yourselves mates that you may find tranquility in them.”',
@@ -786,12 +786,12 @@
         toggle: 'മലയാളം', copied: 'Venue details copied'
       },
       ml: {
-        gate_label: 'നിക്കാഹ് ക്ഷണം', loading: 'ക്ഷണക്കത്ത് തുറക്കുന്നു...',
+        gate_label: 'റിസപ്ഷൻ ക്ഷണം', loading: 'ക്ഷണക്കത്ത് തുറക്കുന്നു...',
         hero_sub: 'അല്ലാഹുവിന്റെ അനുഗ്രഹത്തോടെ, ഈ സന്തോഷവേളയിൽ പങ്കുചേരാൻ ഇരുകുടുംബങ്ങളും സ്നേഹപൂർവ്വം ക്ഷണിക്കുന്നു.',
         val_date: 'ഞായർ, 2027 ജനുവരി 24',
         quran_sub: 'നിങ്ങൾക്ക് സമാധാനം ലഭിക്കേണ്ടതിനായി നിങ്ങളിൽ നിന്നുതന്നെ ഇണകളെ സൃഷ്ടിച്ചത് അവന്റെ ദൃഷ്ടാന്തങ്ങളിൽ പെട്ടതാണ്.',
         dua_sub: 'അല്ലാഹു നിങ്ങളെ അനുഗ്രഹിക്കട്ടെ, നന്മയിൽ ഒരുമിപ്പിക്കട്ടെ.',
-        cd_title: 'നിക്കാഹിലേക്ക്', u_d: 'ദിവസം', u_h: 'മണിക്കൂർ', u_m: 'മിനിറ്റ്', u_s: 'സെക്കൻഡ്',
+        cd_title: 'റിസപ്ഷനിലേക്ക്', u_d: 'ദിവസം', u_h: 'മണിക്കൂർ', u_m: 'മിനിറ്റ്', u_s: 'സെക്കൻഡ്',
         toggle: 'English', copied: 'വേദി വിവരങ്ങൾ പകർത്തി'
       }
     };
@@ -874,13 +874,13 @@
       const ics = [
         'BEGIN:VCALENDAR', 'VERSION:2.0', 'BEGIN:VEVENT',
         'DTSTART:20270124T103000Z', 'DTEND:20270124T143000Z',
-        'SUMMARY:Nikah — Mohammed Mufas T & Najiya Abdulsalam T',
+        'SUMMARY:Reception — Mohammed Mufas T & Najiya Abdulsalam T',
         'LOCATION:Meghdoot Garden Lounge',
         'END:VEVENT', 'END:VCALENDAR'
       ].join('\r\n');
       const a = document.createElement('a');
       a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' }));
-      a.download = 'nikah-24-jan-2027.ics';
+      a.download = 'reception-24-jan-2027.ics';
       a.click();
     });
 
